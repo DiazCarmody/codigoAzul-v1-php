@@ -1,10 +1,12 @@
 # **Código Azul**
 **Aplicación Web Código Azul**, desarrollada por Henze y Díaz Carmody, con valiosos aportes de Sala.
-
 - **Backend:** Fausto Díaz Carmody, Santiago Henze  
 - **Frontend:** Santiago Henze, Fausto Díaz Carmody  
 - **Arduino:** Fausto Díaz Carmody, con colaboración del Profesor Ángel Giaccone  
-
+**IMPORTANTE:
+**Este desarrollo presenta diversas fallas de arquitectura, implementación y seguridad, dado a que en el momento del desarrollo me encontraba en secundaria y no poseía suficiente experiencia.
+**De todos modos, estaré subiendo en mi perfil las actualizaciones correspondientes, probablemente se desarrolle todo desde cero.
+**Consideré realizar la nueva versión utilizando la arquitectura de microservicios, pero decidí dejarlo como un monolito separado en capas, algo así como un PBC. 
 ---
 
 ### **¿Qué es Código Azul?**
